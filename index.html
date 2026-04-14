@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akshaya Thakur | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0a192f;
+  --card: #112240;
+  --accent: #64ffda;
+  --text: #ccd6f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  background: rgba(10,25,47,0.95);
+}
+
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+/* HERO */
+.hero {
+  padding: 120px 50px;
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: white;
+}
+
+.hero h2 {
+  color: var(--accent);
+}
+
+/* SECTION */
+section {
+  padding: 80px 50px;
+}
+
+.title {
+  font-size: 28px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #233554;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  margin-left: 20px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  width: 2px;
+  height: 100%;
+  background: var(--accent);
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.circle {
+  width: 15px;
+  height: 15px;
+  background: var(--accent);
+  border-radius: 50%;
+  position: absolute;
+  left: 3px;
+}
+
+.content {
+  margin-left: 30px;
+  background: var(--card);
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.content:hover {
+  background: #233554;
+  transform: translateX(5px);
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background: #233554;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h3>Akshaya</h3>
+  <div>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Hello, I'm</h2>
+  <h1>Akshaya Thakur</h1>
+  <h2>AI/ML Engineer & Problem Solver</h2>
+  <p>
+    I build intelligent systems using Machine Learning and NLP. 
+    Solved 300+ problems and passionate about scalable systems.
+  </p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="title">About Me</h2>
+  <p>
+    Computer Science student specializing in AI/ML. Experienced with BERT, LSTM, and deep learning models.
+    Strong in Data Structures & Algorithms and High Performance Computing.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="title">Education</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="circle"></div>
+      <div class="content">
+        <h3>B.Tech in Computer Science</h3>
+        <p>SR University, Telangana</p>
+        <span>2023 – 2027 | CGPA: 7.6</span>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="circle"></div>
+      <div class="content">
+        <h3>Intermediate (MPC)</h3>
+        <p>TS Model College</p>
+        <span>2020 – 2023 | 83%</span>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="circle"></div>
+      <div class="content">
+        <h3>SSC</h3>
+        <p>Nava Bharath High School</p>
+        <span>2019 – 2020 | 100%</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="title">Projects</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Skincare Recommendation System</h3>
+      <p>NLP + BERT + Deep Learning</p>
+      <a href="https://github.com/ThakurAkshaya/Skincare_Product_Recommendation_System">View →</a>
+    </div>
+
+    <div class="card">
+      <h3>Hospital Management System</h3>
+      <p>Java CLI system using OOP</p>
+      <a href="https://github.com/ThakurAkshaya/Hospital-Management-System">View →</a>
+    </div>
+
+    <div class="card">
+      <h3>Amdahl’s Law Calculator</h3>
+      <p>Python HPC visualization tool</p>
+      <a href="https://github.com/ThakurAkshaya/Amdahl-s-Law-Speedup-Calculator">View →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2 class="title">Skills</h2>
+  <div class="skills">
+    <span>Java</span>
+    <span>Python</span>
+    <span>C</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Machine Learning</span>
+    <span>NLP</span>
+    <span>MySQL</span>
+    <span>DSA</span>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <h2 class="title">Experience</h2>
+  <p>
+    AI/ML Intern – AICTE (Google for Developers)  
+    Worked on ML workflows and supervised learning models.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="title">Contact</h2>
+  <p>Email: akshayasingh0222@gmail.com</p>
+  <p>
+    <a href="https://github.com/ThakurAkshaya">GitHub</a> |
+    <a href="https://www.linkedin.com/in/akshaya-thakur-012585287/">LinkedIn</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Akshaya Thakur</p>
+</footer>
+
+</body>
+</html>
